@@ -2,7 +2,7 @@
  * HP 17bII+ Silver — Service Worker (Offline-First & Auto-Update)
  */
 
-const CACHE_NAME = 'hp17bii-pwa-v1.0';
+const CACHE_NAME = 'hp17bii-pwa-v1.1';
 
 const PRECACHE_ASSETS = [
   './',
